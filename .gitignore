@@ -10,18 +10,18 @@ env/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Intermediate training caches and quick-test outputs
-hasil_tf_lstm_2021/antara/
-hasil_tf_lstm_2021/uji_cepat/
+# Intermediate training caches and fast-mode outputs
+results_tf_lstm/cache/
+results_tf_lstm/fast_mode/
 *.npz
 *.zip
 
-# Generated local outputs (optional to keep untracked when re-running locally)
-hasil_tf_lstm_2021/tabel/
-hasil_tf_lstm_2021/gambar/
-hasil_tf_lstm_2021/konfigurasi_terkunci.json
-hasil_tf_lstm_2021/ramalan_linear.csv
-hasil_tf_lstm_2021/ramalan_uji.csv
+# Regenerable local execution artifacts
+results_tf_lstm/tables/
+results_tf_lstm/figures/
+results_tf_lstm/locked_config.json
+results_tf_lstm/linear_forecasts.csv
+results_tf_lstm/test_forecasts.csv
 
 # OS & editor artifacts
 .DS_Store

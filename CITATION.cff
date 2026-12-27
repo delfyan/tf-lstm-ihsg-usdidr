@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or dataset snapshot in your research, please cite it using the metadata below."
 type: software
-title: "Hybrid Transfer Function–LSTM Models for IHSG Return Forecasting with USD/IDR Exogenous Input"
+title: "Forecasting Jakarta Composite Index (IHSG) Returns with a Hybrid Transfer Function–LSTM Model Using the USD/IDR Exchange Rate as Input"
 version: 1.0.0
 date-released: "2026-12-27"
 license: MIT
