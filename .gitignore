@@ -1,0 +1,30 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Intermediate training caches and quick-test outputs
+hasil_tf_lstm_2021/antara/
+hasil_tf_lstm_2021/uji_cepat/
+*.npz
+*.zip
+
+# Generated local outputs (optional to keep untracked when re-running locally)
+hasil_tf_lstm_2021/tabel/
+hasil_tf_lstm_2021/gambar/
+hasil_tf_lstm_2021/konfigurasi_terkunci.json
+hasil_tf_lstm_2021/ramalan_linear.csv
+hasil_tf_lstm_2021/ramalan_uji.csv
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

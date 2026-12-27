@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset snapshot in your research, please cite it using the metadata below."
+type: software
+title: "Hybrid Transfer Function–LSTM Models for IHSG Return Forecasting with USD/IDR Exogenous Input"
+version: 1.0.0
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/delfyan/tf-lstm-ihsg-usdidr"
+url: "https://github.com/delfyan/tf-lstm-ihsg-usdidr"
+authors:
+  - given-names: "Muhammad Karunia"
+    family-names: "Akbar"
+  - given-names: "Ilham Ramadhani"
+    family-names: "Imanulloh"
+  - given-names: "Delfyan Ageng"
+    family-names: "Anggoro"
+  - given-names: "Zalfa"
+    family-names: "Adhelia"
+  - given-names: "Fadhil"
+    family-names: "Rahman"
+  - given-names: "Cikal Abyakta"
+    family-names: "Hanif"
+  - given-names: "Irfan"
+    family-names: "Kurniawan"
+keywords:
+  - time series forecasting
+  - transfer function
+  - ARIMAX
+  - LSTM
+  - hybrid forecasting
+  - IHSG
+  - USD/IDR
+  - financial econometrics
+abstract: >-
+  Replication repository for evaluating hybrid Box-Jenkins Transfer Function
+  (ARIMAX) and Long Short-Term Memory (LSTM) architectures—residual-based (H1)
+  and transfer-function lag-selected (H2)—for daily IHSG return forecasting with
+  USD/IDR exogenous input under a strict ex-ante expanding-window protocol.
