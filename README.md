@@ -1,4 +1,4 @@
-# Forecasting Jakarta Composite Index (IHSG) Returns with a Hybrid Transfer Function–LSTM Model Using the USD/IDR Exchange Rate as Input
+# Can Transfer Function and LSTM Hybrids Beat a Random Walk? Ex-Ante Evidence from Daily Jakarta Composite Index Returns and the Rupiah Exchange Rate
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow 2.22](https://img.shields.io/badge/TensorFlow-2.22.1-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
@@ -247,7 +247,7 @@ If you use this code or dataset snapshot in your research, please cite it using 
 ```bibtex
 @misc{akbar2026tflstmihsg,
   author       = {Akbar, Muhammad Karunia and Imanulloh, Ilham Ramadhani and Anggoro, Delfyan Ageng and Adhelia, Zalfa and Rahman, Fadhil and Hanif, Cikal Abyakta and Kurniawan, Irfan},
-  title        = {Forecasting Jakarta Composite Index (IHSG) Returns with a Hybrid Transfer Function--LSTM Model Using the USD/IDR Exchange Rate as Input},
+  title        = {Can Transfer Function and LSTM Hybrids Beat a Random Walk? Ex-Ante Evidence from Daily Jakarta Composite Index Returns and the Rupiah Exchange Rate},
   year         = {2026},
   publisher    = {GitHub},
   howpublished = {\url{https://github.com/delfyan/tf-lstm-ihsg-usdidr}}
