@@ -8,7 +8,8 @@
 
 Official replication repository for the empirical study evaluating Box–Jenkins Transfer Function (ARIMAX) and Long Short-Term Memory (LSTM) hybrid models for daily Jakarta Composite Index (IHSG, `^JKSE`) return forecasting with USD/IDR exchange-rate (`IDR=X`) exogenous input.
 
-**Authors:** Muhammad Karunia Akbar, Ilham Ramadhani Imanulloh, Delfyan Ageng Anggoro, Zalfa Adhelia, Fadhil Rahman, Cikal Abyakta Hanif, and Irfan Kurniawan.
+**Authors:** Muhammad Karunia Akbar, Muhammad Irfan Kurniawan, Delfyan Ageng Anggoro, Cikal Abyakta Hanif, Zalfa Adhelia, Fadhil Rahman Saputra, and Ilham Ramadhani Imanulloh  
+**Affiliation:** Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia
 
 <p align="center">
   <img src="assets/02_split_diagram.png" alt="Chronological Train-Validation-Test Split and Rolling Refit Schedule" width="850">
@@ -219,13 +220,15 @@ Neural model metrics are reported as mean $`\pm`$ standard deviation across 10 i
 
 ### 3. Robustness Summary
 
-| Analysis | Smallest RMSE | ARIMAX vs. RW (%) | LSTM vs. RW (%) | H1 vs. RW (%) | H2 vs. RW (%) | Significant Hybrid Wins (Holm 5%) |
+| Analysis | Smallest RMSE | ARIMAX vs. RW (%) | LSTM vs. RW (%) | H1 vs. RW (%) | H2 vs. RW (%) | Significant Tests (Holm 5%) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Main analysis ($`h=1`$, 281 days)** | Random walk | −0.45 | −0.61 | −1.07 | −0.40 | 0 / 16 |
-| **Without outliers ($`\lvert y_t \rvert \le 0.0392`$, 270 days)** | Random walk | −0.57 | −0.92 | −1.48 | −0.63 | 0 / 16 |
-| **First half of test data (140 days)** | ARIMA (+0.16%) | −0.08 | −0.47 | −0.56 | −0.29 | 0 / 16 |
-| **Second half of test data (141 days)** | Random walk | −0.62 | −0.67 | −1.29 | −0.46 | 0 / 16 *(RW beats ARIMAX & H1; LSTM beats H1)* |
-| **5-day horizon ($`h=5`$, 277 origins)** | Random walk | −0.09 | −0.77 | −1.42 | −0.49 | 0 / 16 |
+| **Main analysis ($`h=1`$, 281 days)** | Random walk | −0.45 | −0.61 | −1.07 | −0.40 | 0 / 24 *(0 hybrid wins)* |
+| **Without outliers ($`\lvert y_t \rvert \le 0.0392`$, 270 days)** | Random walk | −0.57 | −0.92 | −1.48 | −0.63 | 0 / 24 *(0 hybrid wins)* |
+| **First half of test data (140 days)** | ARIMA (+0.16%) | −0.08 | −0.47 | −0.56 | −0.29 | 0 / 24 *(0 hybrid wins)* |
+| **Second half of test data (141 days)** | Random walk | −0.62 | −0.67 | −1.29 | −0.46 | 5 / 24 *(RW beats ARIMAX & H1; LSTM beats H1; 0 hybrid wins)* |
+| **5-day horizon ($`h=5`$, 277 origins)** | Random walk | −0.09 | −0.77 | −1.42 | −0.49 | 0 / 24 *(0 hybrid wins)* |
+
+> *Sign note:* Values above show percentage RMSE **gain** over the random walk ($`100 \times (1 - \text{RMSE}/\text{RMSE}_{\text{RW}})`$, where negative values denote larger error than RW), matching the notebook output. Table XVI(b) of the accompanying paper reports the equivalent percentage RMSE **change** with the opposite sign.
 
 ---
 
@@ -246,7 +249,7 @@ If you use this code or dataset snapshot in your research, please cite it using 
 
 ```bibtex
 @misc{akbar2026tflstmihsg,
-  author       = {Akbar, Muhammad Karunia and Imanulloh, Ilham Ramadhani and Anggoro, Delfyan Ageng and Adhelia, Zalfa and Rahman, Fadhil and Hanif, Cikal Abyakta and Kurniawan, Irfan},
+  author       = {Akbar, Muhammad Karunia and Kurniawan, Muhammad Irfan and Anggoro, Delfyan Ageng and Hanif, Cikal Abyakta and Adhelia, Zalfa and Saputra, Fadhil Rahman and Imanulloh, Ilham Ramadhani},
   title        = {Can Transfer Function and LSTM Hybrids Beat a Random Walk? Ex-Ante Evidence from Daily Jakarta Composite Index Returns and the Rupiah Exchange Rate},
   year         = {2026},
   publisher    = {GitHub},

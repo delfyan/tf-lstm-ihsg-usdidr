@@ -1,53 +1,45 @@
 # References
 
-Methodological and empirical literature underlying the models, diagnostics, and forecast-evaluation procedures implemented in `TF_LSTM_IHSG_USDIDR.ipynb`.
+The references below match the numbered bibliography (`[1]`–`[21]`) of the accompanying manuscript, *Can Transfer Function and LSTM Hybrids Beat a Random Walk? Ex-Ante Evidence from Daily Jakarta Composite Index Returns and the Rupiah Exchange Rate*.
 
-## Time Series Econometrics & Transfer Function Modeling
+1. **[1]** G. E. P. Box, G. M. Jenkins, G. C. Reinsel, and G. M. Ljung, *Time Series Analysis: Forecasting and Control*, 5th ed. Hoboken, NJ, USA: John Wiley & Sons, Inc., 2015.
 
-- **Box, G. E. P., Jenkins, G. M., Reinsel, G. C., & Ljung, G. M. (2015).** *Time Series Analysis: Forecasting and Control* (5th ed.). John Wiley & Sons.  
-  *(Box–Jenkins transfer function identification, prewhitening, cross-correlation impulse response weights, and residual–input portmanteau adequacy tests.)*
-- **Dickey, D. A., & Fuller, W. A. (1979).** Distribution of the estimators for autoregressive time series with a unit root. *Journal of the American Statistical Association*, 74(366a), 427–431.  
-  *(Augmented Dickey–Fuller unit-root test.)*
-- **Granger, C. W. J. (1969).** Investigating causal relations by econometric models and cross-spectral methods. *Econometrica*, 37(3), 424–438.  
-  *(Bidirectional Granger causality testing.)*
-- **Hurvich, C. M., & Tsai, C.-L. (1989).** Regression and time series model selection in small samples. *Biometrika*, 76(2), 297–307.  
-  *(Bias-corrected Akaike Information Criterion, AICc.)*
-- **Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., & Shin, Y. (1992).** Testing the null hypothesis of stationarity against the alternative of a unit root. *Journal of Econometrics*, 54(1–3), 159–178.  
-  *(KPSS stationarity test.)*
-- **Ljung, G. M., & Box, G. E. P. (1978).** On a measure of lack of fit in time series models. *Biometrika*, 65(2), 297–303.  
-  *(Ljung–Box portmanteau autocorrelation test on residuals and squared residuals.)*
+2. **[2]** L. D. Haugh and G. E. P. Box, "Identification of Dynamic Regression (Distributed Lag) Models Connecting Two Time Series," *J. Am. Stat. Assoc.*, vol. 72, no. 357, pp. 121–130, Mar. 1977, doi: [10.1080/01621459.1977.10479920](https://doi.org/10.1080/01621459.1977.10479920).
 
-## Nonlinearity & Conditional Heteroskedasticity Diagnostics
+3. **[3]** S. Hochreiter and J. Schmidhuber, "Long Short-Term Memory," *Neural Comput.*, vol. 9, no. 8, pp. 1735–1780, Nov. 1997, doi: [10.1162/neco.1997.9.8.1735](https://doi.org/10.1162/neco.1997.9.8.1735).
 
-- **Broock, W. A., Scheinkman, J. A., Dechert, W. D., & LeBaron, B. (1996).** A test for independence based on the correlation dimension. *Econometric Reviews*, 15(3), 197–235.  
-  *(BDS test for residual i.i.d. independence and nonlinear dependence.)*
-- **Engle, R. F. (1982).** Autoregressive conditional heteroscedasticity with estimates of the variance of United Kingdom inflation. *Econometrica*, 50(4), 987–1007.  
-  *(ARCH-LM test for conditional volatility clustering.)*
-- **Jarque, C. M., & Bera, A. K. (1980).** Efficient tests for normality, homoscedasticity and serial independence of regression residuals. *Economics Letters*, 6(3), 255–259.  
-  *(Jarque–Bera normality test.)*
+4. **[4]** G. P. Zhang, "Time series forecasting using a hybrid ARIMA and neural network model," *Neurocomputing*, vol. 50, pp. 159–175, Jan. 2003, doi: [10.1016/S0925-2312(01)00702-0](https://doi.org/10.1016/S0925-2312(01)00702-0).
 
-## Deep Learning & Hybrid Linear–Nonlinear Forecasting
+5. **[5]** H. Hewamalage, K. Ackermann, and C. Bergmeir, "Forecast evaluation for data scientists: common pitfalls and best practices," *Data Min. Knowl. Discov.*, vol. 37, no. 2, pp. 788–832, Mar. 2023, doi: [10.1007/s10618-022-00894-5](https://doi.org/10.1007/s10618-022-00894-5).
 
-- **Hochreiter, S., & Schmidhuber, J. (1997).** Long short-term memory. *Neural Computation*, 9(8), 1735–1780.  
-  *(LSTM recurrent neural network architecture.)*
-- **Zhang, G. P. (2003).** Time series forecasting using a hybrid ARIMA and neural network model. *Neurocomputing*, 50, 159–175.  
-  *(Additive residual-modeling hybrid paradigm corresponding to H1.)*
-- **Khashei, M., & Bijari, M. (2011).** A novel hybridization of artificial neural networks and ARIMA models for time series forecasting. *Applied Soft Computing*, 11(2), 2664–2675.  
-  *(Alternative linear–nonlinear hybrid integration using linear-model structure to inform neural inputs, related to H2.)*
+6. **[6]** S. Wahyuni, Farikhin, and I. J. Suprayitno, "Peramalan fungsi transfer single input Indeks Harga Saham Gabungan terhadap saham negara terdekat," *Jurnal Statistika Universitas Muhammadiyah Semarang*, vol. 2, no. 2, pp. 49–56, Nov. 2014, doi: [10.26714/JSUNIMUS.2.2.2014](https://doi.org/10.26714/JSUNIMUS.2.2.2014).
 
-## Forecast Evaluation, Benchmarks & Multiple Testing
+7. **[7]** L. J. Asrini, "Penentuan model Indeks Harga Saham Gabungan (IHSG) menggunakan analisis fungsi transfer," *Jurnal Muara Sains, Teknologi, Kedokteran dan Ilmu Kesehatan*, vol. 1, no. 1, pp. 18–28, Apr. 2017, doi: [10.24912/jmstkik.v1i1.388](https://doi.org/10.24912/jmstkik.v1i1.388).
 
-- **Clark, T. E., & West, K. D. (2007).** Approximately normal tests for equal predictive accuracy in nested models. *Journal of Econometrics*, 138(1), 291–311.  
-  *(One-sided Clark–West test for nested linear models: Random walk vs. ARIMAX and ARIMA vs. ARIMAX.)*
-- **Diebold, F. X., & Mariano, R. S. (1995).** Comparing predictive accuracy. *Journal of Business & Economic Statistics*, 13(3), 253–263.  
-  *(Diebold–Mariano equal predictive accuracy test.)*
-- **Fama, E. F. (1970).** Efficient capital markets: A review of theory and empirical work. *The Journal of Finance*, 25(2), 383–417.  
-  *(Random-walk benchmark in daily equity return forecasting.)*
-- **Harvey, D., Leybourne, S., & Newbold, P. (1997).** Testing the equality of prediction mean squared errors. *International Journal of Forecasting*, 13(2), 281–291.  
-  *(Harvey–Leybourne–Newbold finite-sample correction for the Diebold–Mariano statistic.)*
-- **Holm, S. (1979).** A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics*, 6(2), 65–70.  
-  *(Holm–Bonferroni family-wise error rate adjustment across pairwise comparisons.)*
-- **Hyndman, R. J., & Koehler, A. B. (2006).** Another look at measures of forecast accuracy. *International Journal of Forecasting*, 22(4), 679–688.  
-  *(Mean Absolute Scaled Error, MASE, and scale-free forecast evaluation.)*
-- **Meese, R. A., & Rogoff, K. (1983).** Empirical exchange rate models of the seventies: Do they fit out of sample? *Journal of International Economics*, 14(1–2), 3–24.  
-  *(Difficulty of outperforming the naive random walk in out-of-sample exchange-rate and financial forecasting.)*
+8. **[8]** A. I. E. Nensi, M. Al Maida, K. Anwar Notodiputro, Y. Angraini, and L. N. A. Mualifah, "Performance Analysis of ARIMA, LSTM, and Hybrid ARIMA-LSTM in Forecasting the Composite Stock Price Index," *CAUCHY: Jurnal Matematika Murni dan Aplikasi*, vol. 10, no. 2, pp. 588–604, Jun. 2025, doi: [10.18860/cauchy.v10i2.33379](https://doi.org/10.18860/cauchy.v10i2.33379).
+
+9. **[9]** C. Ermawati and Gunardi, "Peramalan Data Runtun Waktu Menggunakan Model Hibrida Autoregressive Integrated Moving Average Dengan Variabel Eksogen dan Long Short-Term Memory Berdasarkan Algoritma Genetika," Universitas Gadjah Mada, Yogyakarta, 2025. Accessed: Dec. 31, 2026. [Online]. Available: https://etd.repository.ugm.ac.id/penelitian/detail/250343
+
+10. **[10]** F. X. Diebold and R. S. Mariano, "Comparing Predictive Accuracy," *Journal of Business & Economic Statistics*, vol. 13, no. 3, pp. 253–263, Jul. 1995, doi: [10.1080/07350015.1995.10524599](https://doi.org/10.1080/07350015.1995.10524599).
+
+11. **[11]** D. Harvey, S. Leybourne, and P. Newbold, "Testing the equality of prediction mean squared errors," *Int. J. Forecast.*, vol. 13, no. 2, pp. 281–291, Jun. 1997, doi: [10.1016/S0169-2070(96)00719-4](https://doi.org/10.1016/S0169-2070(96)00719-4).
+
+12. **[12]** T. E. Clark and K. D. West, "Approximately normal tests for equal predictive accuracy in nested models," *J. Econom.*, vol. 138, no. 1, pp. 291–311, May 2007, doi: [10.1016/j.jeconom.2006.05.023](https://doi.org/10.1016/j.jeconom.2006.05.023).
+
+13. **[13]** K. N. Khikmah, K. Sadik, and I. Indahwati, "Transfer function and ARIMA model for forecasting BI rate in Indonesia," *BAREKENG: Jurnal Ilmu Matematika dan Terapan*, vol. 17, no. 3, pp. 1359–1366, Sep. 2023, doi: [10.30598/barekengvol17iss3pp1359-1366](https://doi.org/10.30598/barekengvol17iss3pp1359-1366).
+
+14. **[14]** N. Suhermi, Suhartono, D. D. Prastyo, and B. Ali, "Roll motion prediction using a hybrid deep learning and ARIMA model," *Procedia Comput. Sci.*, vol. 144, pp. 251–258, 2018, doi: [10.1016/j.procs.2018.10.526](https://doi.org/10.1016/j.procs.2018.10.526).
+
+15. **[15]** N. Suhermi, Suhartono, R. P. Permata, and S. P. Rahayu, "Forecasting the Search Trend of Muslim Clothing in Indonesia on Google Trends Data Using ARIMAX and Neural Network," in *Soft Computing in Data Science (SCDS 2019)*, Communications in Computer and Information Science, vol. 1100. Singapore: Springer, 2019, pp. 272–286, doi: [10.1007/978-981-15-0399-3_22](https://doi.org/10.1007/978-981-15-0399-3_22).
+
+16. **[16]** N. Suhermi, Suhartono, S. P. Rahayu, B. Ali, D. Dahlila, and R. R. Aisy, "Multivariate Time Series Forecasting using Hybrid Vector Autoregressive and Neural Network for Coupled Roll-Sway-Yaw Motions Prediction," *JOIV: International Journal on Informatics Visualization*, vol. 9, no. 4, pp. 1724–1732, Jul. 2025, doi: [10.62527/joiv.9.4.3077](https://doi.org/10.62527/joiv.9.4.3077).
+
+17. **[17]** F. H. Sembiring, R. P. Permata, and R. Ni'mah, "Comparative Study of Hybrid ARIMA-LSTM and ARIMAX-LSTM for Bitcoin Forecasting with Data Partitioning," *CAUCHY: Jurnal Matematika Murni dan Aplikasi*, vol. 10, no. 2, pp. 722–737, Jul. 2025, doi: [10.18860/cauchy.v10i2.35118](https://doi.org/10.18860/cauchy.v10i2.35118).
+
+18. **[18]** M. T. Arrozik, T. C. Nur Muhaimin, and M. S. Koibur, "Hybrid ARIMAX-LSTM Modeling with Elastic Net for Forecasting the Education Index of Jambi Province," *CAUCHY: Jurnal Matematika Murni dan Aplikasi*, vol. 11, no. 2, pp. 1754–1772, 2026, doi: [10.18860/cauchy.v11i2.40192](https://doi.org/10.18860/cauchy.v11i2.40192).
+
+19. **[19]** Yahoo Finance, "^JKSE and IDR=X Historical Data." Accessed: Dec. 31, 2026. [Online]. Available: https://finance.yahoo.com/quote/%5EJKSE/history/
+
+20. **[20]** Bank Indonesia, "Jakarta Interbank Spot Dollar Rate (JISDOR)." Accessed: Dec. 31, 2026. [Online]. Available: https://www.bi.go.id/en/statistik/informasi-kurs/jisdor
+
+21. **[21]** R. J. Hyndman and A. B. Koehler, "Another look at measures of forecast accuracy," *Int. J. Forecast.*, vol. 22, no. 4, pp. 679–688, Oct. 2006, doi: [10.1016/j.ijforecast.2006.03.001](https://doi.org/10.1016/j.ijforecast.2006.03.001).

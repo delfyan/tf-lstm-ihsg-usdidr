@@ -3,36 +3,43 @@ message: "If you use this code or dataset snapshot in your research, please cite
 type: software
 title: "Can Transfer Function and LSTM Hybrids Beat a Random Walk? Ex-Ante Evidence from Daily Jakarta Composite Index Returns and the Rupiah Exchange Rate"
 version: 1.0.0
-date-released: "2026-12-27"
+date-released: "2026-12-31"
 license: MIT
 repository-code: "https://github.com/delfyan/tf-lstm-ihsg-usdidr"
 url: "https://github.com/delfyan/tf-lstm-ihsg-usdidr"
 authors:
   - given-names: "Muhammad Karunia"
     family-names: "Akbar"
-  - given-names: "Ilham Ramadhani"
-    family-names: "Imanulloh"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
+  - given-names: "Muhammad Irfan"
+    family-names: "Kurniawan"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
   - given-names: "Delfyan Ageng"
     family-names: "Anggoro"
-  - given-names: "Zalfa"
-    family-names: "Adhelia"
-  - given-names: "Fadhil"
-    family-names: "Rahman"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
   - given-names: "Cikal Abyakta"
     family-names: "Hanif"
-  - given-names: "Irfan"
-    family-names: "Kurniawan"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
+  - given-names: "Zalfa"
+    family-names: "Adhelia"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
+  - given-names: "Fadhil Rahman"
+    family-names: "Saputra"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
+  - given-names: "Ilham Ramadhani"
+    family-names: "Imanulloh"
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
 keywords:
-  - time series forecasting
-  - transfer function
   - ARIMAX
-  - LSTM
+  - ex-ante evaluation
   - hybrid forecasting
-  - IHSG
-  - USD/IDR
-  - financial econometrics
+  - Jakarta Composite Index
+  - LSTM
+  - random walk
+  - transfer function
 abstract: >-
-  Replication repository for evaluating hybrid Box-Jenkins Transfer Function
-  (ARIMAX) and Long Short-Term Memory (LSTM) architectures—residual-based (H1)
-  and transfer-function lag-selected (H2)—for daily IHSG return forecasting with
-  USD/IDR exogenous input under a strict ex-ante expanding-window protocol.
+  Replication repository for evaluating whether combining a Box-Jenkins
+  transfer function model of the USD/IDR exchange rate with a Long Short-Term
+  Memory (LSTM) network improves out-of-sample forecasting of daily Jakarta
+  Composite Index (IHSG) log returns under a unified expanding-window ex-ante
+  protocol re-estimated every 20 trading days across 10 random seeds.
